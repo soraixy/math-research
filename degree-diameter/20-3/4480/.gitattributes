@@ -1,0 +1,6 @@
+# Preserve certificate and manifest bytes across checkouts.
+graph.s6 -text
+chart.json -text
+SHA256SUMS -text
+*.md text eol=lf
+*.py text eol=lf
